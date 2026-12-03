@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "build": "pnpm -r --if-present --parallel build",
-    "lint": "pnpm -r --if-present --parallel lint",
-    "lint-fix": "pnpm -r --if-present --parallel lint-fix",
+    "lint": "oxfmt --check && pnpm -r --if-present --parallel lint",
+    "lint-fix": "oxfmt && pnpm -r --if-present --parallel lint-fix",
     "format": "oxfmt",
     "format:check": "oxfmt --check"
   },
@@ -16,7 +16,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.25.1",
+      "version": "12.26.0",
       "onFail": "download"
     },
     "runtime": {
